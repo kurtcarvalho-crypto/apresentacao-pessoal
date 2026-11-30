@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apresentação Pessoal - Kurt Nicolas de Carvalho</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .presentation-container {
+      width: 100%;
+      max-width: 960px;
+      background-color: #1e293b;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      overflow: hidden;
+      border: 1px solid #334155;
+    }
+
+    .slide {
+      display: none;
+      padding: 40px;
+      min-height: 520px;
+      animation: fadeIn 0.4s ease;
+    }
+
+    .slide.active {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .slide-tag {
+      display: inline-block;
+      background-color: #38bdf8;
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #f1f5f9;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .slide-text p {
+      color: #cbd5e1;
+      font-size: 1rem;
+      line-height: 1.65;
+      margin-bottom: 14px;
+      text-align: justify;
+    }
+
+    .slide-image {
+      width: 100%;
+      height: 360px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid #334155;
+      background-color: #0f172a;
+    }
+
+    .slide-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 40px;
+      background-color: #0f172a;
+      border-top: 1px solid #334155;
+    }
+
+    button {
+      background-color: #38bdf8;
+      color: #0f172a;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background-color 0.2s, transform 0.1s;
+    }
+
+    button:hover:not(:disabled) {
+      background-color: #7dd3fc;
+    }
+
+    button:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+
+    button:disabled {
+      background-color: #334155;
+      color: #64748b;
+      cursor: not-allowed;
+    }
+
+    .counter {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .slide.active {
+        grid-template-columns: 1fr;
+        padding: 24px;
+      }
+      .slide-image {
+        height: 220px;
+      }
+      .controls {
+        padding: 16px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="presentation-container">
+    <!-- SLIDE 1 -->
+    <section class="slide active">
+      <div class="slide-text">
+        <span class="slide-tag">Slide 01 • Identificação e Raízes</span>
+        <h1>Quem sou eu e de onde venho</h1>
+        <p>
+          Meu nome completo é <strong>Kurt Nicolas de Carvalho</strong>, tenho 18 anos e estou cursando o 3º ano do Ensino Médio. Nasci em Curitiba, capital do Paraná, e hoje moro em São José dos Pinhais, onde vivo com a minha mãe. Essa mudança de cidade e a convivência diária em casa construíram a base do que sou hoje.
+        </p>
+        <p>
+          Na minha infância, as lembranças mais marcantes vêm dos momentos simples do dia a dia: as brincadeiras sem pressa, a curiosidade por descobrir como as coisas ao redor funcionavam e o apoio constante dentro de casa. Foram anos tranquilos que ensinaram o valor das pequenas conquistas e da família.
+        </p>
+      </div>
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Paisagem urbana e natureza representando raízes e crescimento">
+      </div>
+    </section>
+
+    <!-- SLIDE 2 -->
+    <section class="slide">
+      <div class="slide-text">
+        <span class="slide-tag">Slide 02 • Trajetória Escolar</span>
+        <h1>Estudos, desafios e aprendizados</h1>
+        <p>
+          Minha trajetória escolar sempre seguiu um ritmo normal e constante, tendo estudado em apenas uma escola anterior, o Colégio Almir Ferraz. Ao longo do ensino, descobri afinidade especial por duas áreas: <strong>Biologia</strong>, pela compreensão da vida, e <strong>Matemática Financeira</strong>, pela lógica aplicada ao dinheiro.
+        </p>
+        <p>
+          Minha principal dificuldade foi justamente conectar a teoria dessas matérias favoritas com a aplicação real no cotidiano. Superei esse obstáculo na prática: a visita à universidade <strong>PUCPR</strong>, os trabalhos de apresentação e as aulas práticas de Biologia marcaram minha formação e mostraram que aprendo muito melhor observando, testando e colocando a mão na massa.
+        </p>
+      </div>
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="Laboratório de biologia e pesquisa científica">
+      </div>
+    </section>
+
+    <!-- SLIDE 3 -->
+    <section class="slide">
+      <div class="slide-text">
+        <span class="slide-tag">Slide 03 • Personalidade e Rotina</span>
+        <h1>Hobbies, valores e habilidades</h1>
+        <p>
+          Fora da sala de aula, busco equilibrar as responsabilidades dos estudos com atividades que ajudam a relaxar e manter a mente ativa. Gosto de ouvir música, passar um tempo jogando e praticar hobbies como tocar violão, além de explorar ideias e projetos criativos no computador durante o tempo livre.
+        </p>
+        <p>
+          Carrego como valores fundamentais a honestidade, o respeito pelo próximo e a resiliência diante dos problemas. Entre minhas principais habilidades estão a atenção aos detalhes, a paciência para analisar situações com calma e a facilidade em buscar soluções práticas quando algo precisa ser ajustado.
+        </p>
+      </div>
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=800&q=80" alt="Violão e ambiente de estudo e lazer">
+      </div>
+    </section>
+
+    <!-- SLIDE 4 -->
+    <section class="slide">
+      <div class="slide-text">
+        <span class="slide-tag">Slide 04 • Planos e Conclusão</span>
+        <h1>Metas, futuro e encerramento</h1>
+        <p>
+          No curto prazo, meu foco total está em encerrar o 3º ano do Ensino Médio com bons resultados, manter a disciplina nos estudos e continuar aprendendo habilidades novas que agreguem ao meu desenvolvimento pessoal e acadêmico.
+        </p>
+        <p>
+          Para o futuro, planejo ingressar na faculdade, construir uma carreira sólida em uma área que una raciocínio lógico e impacto real, e conquistar independência para viajar e conhecer novos lugares. Encerro esta apresentação com a certeza de que cada experiência vivida até aqui foi essencial para preparar os próximos passos.
+        </p>
+      </div>
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Horizonte representando planos e futuro">
+      </div>
+    </section>
+
+    <!-- CONTROLES -->
+    <div class="controls">
+      <button id="prevBtn" onclick="changeSlide(-1)" disabled>← Anterior</button>
+      <span class="counter" id="slideCounter">Slide 1 de 4</span>
+      <button id="nextBtn" onclick="changeSlide(1)">Próximo →</button>
+    </div>
+  </div>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const counter = document.getElementById('slideCounter');
+
+    function changeSlide(direction) {
+      slides[currentSlide].classList.remove('active');
+      currentSlide += direction;
+      slides[currentSlide].classList.add('active');
+
+      prevBtn.disabled = currentSlide === 0;
+      nextBtn.disabled = currentSlide === slides.length - 1;
+      counter.textContent = `Slide ${currentSlide + 1} de ${slides.length}`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' && currentSlide < slides.length - 1) changeSlide(1);
+      if (e.key === 'ArrowLeft' && currentSlide > 0) changeSlide(-1);
+    });
+  </script>
+
+</body>
+</html>
